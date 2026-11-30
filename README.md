@@ -1,8 +1,8 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:5BCEFA,28:5BCEFA,28:F5A9B8,50:F5A9B8,50:FFFFFF,72:FFFFFF,72:F5A9B8,100:F5A9B8&section=header&text=Nova&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Baummarder%20%E2%80%A2%20Trans%20Developer%20%E2%80%A2%20Protogen&descSize=18&descAlignY=57" width="100%" alt="Nova — trans developer and Protogen" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:5BCEFA,28:5BCEFA,28:F5A9B8,50:F5A9B8,50:FFFFFF,72:FFFFFF,72:F5A9B8,100:F5A9B8&section=header&text=Nova&fontSize=58&fontCo[...]
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=5BCEFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Nova+%F0%9F%8C%B2;Software+%26+Systems+Developer;Exploring+Emulation+%26+Reverse+Engineering;Building+things+that+shouldn't+exist+%3A3" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=5BCEFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Nova+%F0%9F%8C%B2;Software+%[...]
 
 ### Trans developer · Maker · Open-source enthusiast
 
@@ -32,7 +32,7 @@ I'm a trans and pansexual developer from Heilbronn, Germany, interested in build
 - 🔧 Reverse engineering, custom firmware and unusual hardware.
 - 🌍 Fluent in German and English.
 - ⚧️ Trans and pansexual.
-- 🏳️‍🌈 Pronouns: **xier/xiers** — any pronouns are cool too.
+- 🏳️‍🌈 Pronouns: **any** — if you need to choose, **she/her**.
 - 🐾 Protogen furry.
 - 🌲 Trees, cozy vibes and ambitious projects.
 
@@ -158,7 +158,7 @@ It should **support people, not replace them**. Humans should remain involved, m
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=baummarder&theme=transparent&hide_border=true&ring=5BCEFA&fire=F5A9B8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5BCEFA&sideLabels=F5A9B8&dates=FFFFFF" alt="GitHub contribution streak" width="75%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=baummarder&theme=transparent&hide_border=true&ring=5BCEFA&fire=F5A9B8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5BCEFA&sideL[...]
 
 </div>
 
@@ -168,6 +168,6 @@ It should **support people, not replace them**. Humans should remain involved, m
 
 *Building weird, useful and ambitious things — one commit at a time. 🌲*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:5BCEFA,28:5BCEFA,28:F5A9B8,50:F5A9B8,50:FFFFFF,72:FFFFFF,72:F5A9B8,100:F5A9B8&section=footer" width="100%" alt="Trans pride flag wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:5BCEFA,28:5BCEFA,28:F5A9B8,50:F5A9B8,50:FFFFFF,72:FFFFFF,72:F5A9B8,100:F5A9B8&section=footer" width="100%" alt="Trans pri[...]
 
 </div>
