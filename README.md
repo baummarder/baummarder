@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:5BCEFA,28:5BCEFA,28:F5A9B8,50:F5A9B8,50:FFFFFF,72:FFFFFF,72:F5A9B8,100:F5A9B8&section=header&text=Nova&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Baummarder%20%E2%80%A2%20Trans%20Developer%20%E2%80%A2%20Protogen&descSize=18&descAlignY=57" width="100%" alt="Nova — trans developer and Protogen" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2E2E2E,18:2E2E2E,18:E53935,34:E53935,34:F9A825,50:F9A825,50:FFFFFF,66:FFFFFF,66:1E88E5,82:1E88E5,82:43A047,100:43A047&section=header&text=Nova&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Baummarder%20%E2%80%A2%20Non-Binary%20Developer%20%E2%80%A2%20Protogen&descSize=18&descAlignY=57" width="100%" alt="Nova — non-binary developer and Protogen, with Disability Pride Flag colors" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=5BCEFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Nova+%F0%9F%8C%B2;Software+%26+Systems+Developer;Exploring+Emulation+%26+Reverse+Engineering;Building+things+that+shouldn't+exist+%3A3" alt="Animated introduction" />
 
-### Trans developer · Maker · Open-source enthusiast
+### Non-binary developer · Maker · Open-source enthusiast
 
 Building software, experimenting with hardware, exploring emulation, reverse engineering and game development.
 
@@ -21,26 +21,30 @@ Building software, experimenting with hardware, exploring emulation, reverse eng
 
 ---
 
-## 🏳️‍⚧️ About me
+## About me
 
 Hey! I'm **Nova**, also known as **Baummarder**.
 
-I'm a trans and pansexual developer from Heilbronn, Germany, interested in building software, understanding systems and experimenting with technology.
+I'm a non-binary and pansexual developer from Heilbronn, Germany, interested in building software, understanding systems and experimenting with technology.
 
 - 🧑‍💻 Software development, hardware tinkering and systems programming.
 - 🎮 Emulation, retro gaming and game development.
 - 🔧 Reverse engineering, custom firmware and unusual hardware.
 - 🌍 Fluent in German and English.
-- ⚧️ Trans and pansexual.
+- 🏳️‍🌈 Non-binary and pansexual.
 - 🏳️‍🌈 Pronouns: **any** — if you need to choose, **she/her**.
 - 🐾 Protogen furry.
 - 🌲 Trees, cozy vibes and ambitious projects.
 
 I enjoy learning by building things, breaking down complicated problems and figuring out how technology works underneath the surface.
 
+## 🐢 Progress & availability
+
+Progress across my projects can be slow. Many need substantial research before I can make progress, and private circumstances also limit the time and energy I can dedicate. Thanks for your patience while projects move forward at different speeds.
+
 ## 🚀 Featured projects
 
-A few things I'm currently building:
+Projects I've built, explored or am still working on:
 
 <table>
 <tr>
@@ -60,6 +64,8 @@ A modern take on the classic Flash workflow, with a custom project format, anima
 ### 🎮 xHoly
 
 **An Xbox emulator written primarily in Rust.**
+
+**Status: stopped for now.** The project is currently paused.
 
 Exploring Xbox One and Xbox Series X|S emulation through High-Level Emulation, native execution and compatibility research.
 
@@ -90,6 +96,13 @@ I like exploring ideas that don't necessarily fit into one category.
 </td>
 </tr>
 </table>
+
+## 🔧 Custom firmware
+
+Custom firmware projects I'm working on or contributing to:
+
+- [CFW for Panasonic DMP-BDT310EG](https://github.com/baummarder/CFW-for-DMP-BDT310EG) — Main developer.
+- CFW for Amazon Fire TV `bueller` — Co-author (private repository).
 
 ## 🧰 Languages & technologies
 
@@ -141,7 +154,6 @@ Technologies I've worked with or experimented with:
 - [AutoTranslator](https://github.com/baummarder/AutoTranslator) — An auto-translator project.
 - [baummarder.github.io](https://github.com/baummarder/baummarder.github.io) — An earlier version of my personal website.
 - [BrownM](https://github.com/baummarder/BrownM) — A Java project exploring software ideas.
-- [CFW-for-DMP-BDT310EG](https://github.com/baummarder/CFW-for-DMP-BDT310EG) — Custom firmware for the DMP-BDT310EG.
 - [FurrytailLauncher](https://github.com/baummarder/FurrytailLauncher) — A Minecraft launcher based on Prism Launcher.
 - [FurryTailLauncherWebsite](https://github.com/baummarder/FurryTailLauncherWebsite) — Website for FurrytailLauncher.
 - [Speech2Aggro](https://github.com/baummarder/Speech2Aggro) — A C# speech-to-activation project.
@@ -168,6 +180,6 @@ It should **support people, not replace them**. Humans should remain involved, m
 
 *Building weird, useful and ambitious things — one commit at a time. 🌲*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:5BCEFA,28:5BCEFA,28:F5A9B8,50:F5A9B8,50:FFFFFF,72:FFFFFF,72:F5A9B8,100:F5A9B8&section=footer" width="100%" alt="Trans pride flag wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:2E2E2E,18:2E2E2E,18:E53935,34:E53935,34:F9A825,50:F9A825,50:FFFFFF,66:FFFFFF,66:1E88E5,82:1E88E5,82:43A047,100:43A047&section=footer" width="100%" alt="Disability Pride Flag colors wave" />
 
 </div>
