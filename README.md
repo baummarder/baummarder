@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2E2E2E,18:2E2E2E,18:E53935,34:E53935,34:F9A825,50:F9A825,50:FFFFFF,66:FFFFFF,66:1E88E5,82:1E88E5,82:43A047,100:43A047&section=header&text=Nova&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Baummarder%20%E2%80%A2%20Non-Binary%20Developer%20%E2%80%A2%20Protogen&descSize=18&descAlignY=57" width="100%" alt="Nova — non-binary developer and Protogen, with Disability Pride Flag colors" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2E2E2E,18:2E2E2E,18:E53935,34:E53935,34:F9A825,50:F9A825,50:FFFFFF,66:FFFFFF,66:1E88E5,82:1E88E5,82:43A047,100:43A047&section=header&text=Nova&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Baummarder%20%E2%80%A2%20Developer%20%E2%80%A2%20Protogen&descSize=18&descAlignY=57" width="100%" alt="Nova — developer and Protogen" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=5BCEFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Nova+%F0%9F%8C%B2;Software+%26+Systems+Developer;Exploring+Emulation+%26+Reverse+Engineering;Building+things+that+shouldn't+exist+%3A3" alt="Animated introduction" />
 
-### Non-binary developer · Maker · Open-source enthusiast
+### Developer · Maker · Open-source enthusiast
 
-Building software, experimenting with hardware, exploring emulation, reverse engineering and game development.
+I build software, experiment with hardware and explore emulation, reverse engineering, custom firmware and game development.
 
 **Open source · Creative freedom · Privacy · Learning in public**
 
-[![Website](https://img.shields.io/badge/Website-baummarder.github.io-5BCEFA?style=for-the-badge&logo=sparkles&logoColor=white)](https://baummarder.github.io)
+[![Website](https://img.shields.io/badge/Website-open--fw.is--a.software-5BCEFA?style=for-the-badge&logo=sparkles&logoColor=white)](https://open-fw.is-a.software/)
 [![YouTube](https://img.shields.io/badge/YouTube-NovaTech__de-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@NovaTech_de)
 [![Modrinth](https://img.shields.io/badge/Modrinth-Concorde-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/user/Concorde)
 [![Bluesky](https://img.shields.io/badge/Bluesky-thatdslguy-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/thatdslguy.bsky.social)
@@ -25,92 +25,70 @@ Building software, experimenting with hardware, exploring emulation, reverse eng
 
 Hey! I'm **Nova**, also known as **Baummarder**.
 
-I'm a non-binary and pansexual developer from Heilbronn, Germany, interested in building software, understanding systems and experimenting with technology.
+I'm a non-binary developer and Protogen furry with a strong interest in software, hardware and how systems work under the hood.
 
-- 🧑‍💻 Software development, hardware tinkering and systems programming.
+- 🧑‍💻 Software development, systems programming and hardware tinkering.
 - 🎮 Emulation, retro gaming and game development.
 - 🔧 Reverse engineering, custom firmware and unusual hardware.
-- 🌍 Fluent in German and English.
-- 🏳️‍🌈 Non-binary and pansexual.
-- 🏳️‍🌈 Pronouns: **any** — if you need to choose, **she/her**.
-- 🐾 Protogen furry.
-- 🌲 Trees, cozy vibes and ambitious projects.
+- 🌐 Open-source projects, self-hosting and infrastructure.
+- 🌍 German and English.
+- 🏳️‍🌈 Pansexual; any pronouns are fine (she/her is also okay).
 
-I enjoy learning by building things, breaking down complicated problems and figuring out how technology works underneath the surface.
-
-## 🐢 Progress & availability
-
-Progress across my projects can be slow. Many need substantial research before I can make progress, and private circumstances also limit the time and energy I can dedicate. Thanks for your patience while projects move forward at different speeds.
+I enjoy learning by building things, investigating complicated problems and bringing older or unusual technology back to life.
 
 ## 🚀 Featured projects
 
-Projects I've built, explored or am still working on:
+| Project | Description | Status |
+|---|---|---|
+| [Open Firmware Collective](https://github.com/baummarder/open-fw) | Open firmware projects, community infrastructure and documentation. | Active |
+| [PidginU](https://github.com/baummarder/PidginU) | Community-maintained Pidgin 2.x fork focused on compatibility and modern XMPP authentication. | Work in progress |
+| [PanaCore](https://github.com/baummarder/CFW-for-DMP-BDT310EG) | Custom firmware research for the Panasonic DMP-BDT310EG. | Research / development |
+| HellFireOS | Operating-system research for the first-generation Amazon Fire TV (bueller). | Work in progress |
+| [NØVA Flash Studio](https://github.com/baummarder/nova-flash-studio) | Native Rust animation and game-development studio inspired by the classic Flash workflow. | In development |
+| [xHoly](https://github.com/baummarder/xHoly) | Research into Xbox One and Xbox Series X|S emulation using High-Level Emulation. | Paused |
+| [GTAVLegacyRW](https://github.com/baummarder/GTAVLegacyRW) | Experiments and rework work around the GTA V Legacy project. | Experimental |
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I also maintain smaller tools, utilities and hardware experiments. Not every experiment becomes a finished release.
 
-### 🦊 NØVA Flash Studio
+## 🖥️ Hardware & software
 
-**A native Rust animation and game development studio.**
+The machines and tools I use for development, testing and experimentation. This is a practical overview, not an exhaustive inventory.
 
-A modern take on the classic Flash workflow, with a custom project format, animation timeline and development tools.
+### Operating systems
 
-[Repository](https://github.com/baummarder/nova-flash-studio)
+- **Windows** — my main desktop environment.
+- **Linux** — including Arch Linux, Debian and Raspberry Pi OS.
+- **macOS** — used for cross-platform testing and development.
 
-</td>
-<td width="50%" valign="top">
+### Development software
 
-### 🎮 xHoly
+| Area | Tools |
+|---|---|
+| IDEs & editors | IntelliJ IDEA, Visual Studio Code |
+| Java runtimes / JDKs | SAP Machine Java 17 and 21 |
+| Version control | Git, GitHub |
+| Languages & scripting | Rust, Java, Python, C, C++, C#, JavaScript, Lua, Scala |
+| Embedded development | ESP-IDF, serial/UART tooling |
+| Local AI | Ollama, LiteLLM, Goose |
+| Shells & build environments | PowerShell, Linux shell, Windows and Linux build toolchains |
 
-**An Xbox emulator written primarily in Rust.**
+### Computers & boards
 
-**Status: stopped for now.** The project is currently paused.
-
-Exploring Xbox One and Xbox Series X|S emulation through High-Level Emulation, native execution and compatibility research.
-
-[Repository](https://github.com/baummarder/xHoly)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🚗 GTAVLegacyRW
-
-**A GTA V Legacy rework project.**
-
-Experimenting with a rework of DanielSant0s' GTA V Legacy project using San Andreas Script.
-
-[Repository](https://github.com/baummarder/GTAVLegacyRW)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔬 Other experiments
-
-From Minecraft launchers and desktop applications to retro hardware firmware and small utilities.
-
-I like exploring ideas that don't necessarily fit into one category.
-
-</td>
-</tr>
-</table>
-
-## 🔧 Custom firmware
-
-Custom firmware projects I'm working on or contributing to:
-
-- [CFW for Panasonic DMP-BDT310EG](https://github.com/baummarder/CFW-for-DMP-BDT310EG) — Main developer.
-- CFW for Amazon Fire TV `bueller` — Co-author (private repository).
+| Device | Hardware / role |
+|---|---|
+| Main desktop | Intel Core i7-12700F, NVIDIA GeForce RTX 5070, 64 GB DDR4, 4 TB NVMe SSD |
+| Arch Linux desktop | AMD FX-6300, NVIDIA GeForce RTX 3070, 16 GB DDR3 |
+| Lenovo ThinkCentre M700 | Intel Core i5-6400, 8 GB DDR4; secondary test machine |
+| Raspberry Pi 4 Model B | Linux, serial console work and hardware experiments |
+| ESP32 development boards | ESP32 / ESP32-S3 projects and embedded development |
+| Retro devices & consoles | Older PCs, handhelds and consoles for preservation, tinkering and homebrew projects |
 
 ## 🧰 Languages & technologies
-
-Technologies I've worked with or experimented with:
 
 **Systems & application development**
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![CSharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -130,29 +108,32 @@ Technologies I've worked with or experimented with:
 ![BASIC](https://img.shields.io/badge/BASIC-8A2BE2?style=flat-square)
 ![Processing](https://img.shields.io/badge/Processing-006699?style=flat-square&logo=processingfoundation&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-![San Andreas Script](https://img.shields.io/badge/San%20Andreas%20Script-111111?style=flat-square)
 
 ## 🔭 Areas of interest
 
-- 🎮 Emulator development and game compatibility.
+- 🎮 Emulator development, game compatibility and homebrew.
 - 🦀 Native desktop applications and systems programming.
 - 🧩 Reverse engineering and software internals.
-- 🔧 Hardware experiments and custom firmware.
-- 🌐 Websites and lightweight web applications.
-- 💾 Retro computing and preservation.
+- 🔧 Hardware experiments, embedded systems and custom firmware.
+- 🌐 Websites, self-hosting and infrastructure.
+- 💾 Retro computing and digital preservation.
+
+## 🐢 Progress & availability
+
+Some projects move slowly because research, testing and debugging take time. I prefer documenting what works, what doesn't and what still needs investigation instead of presenting unfinished experiments as completed software.
 
 ## 🛑 On hold
 
 | Project | Status |
 |---|---|
-| [freeway-src](https://github.com/baummarder/freeway-src) | Paused — continuing this project alone became too much. |
+| [freeway-src](https://github.com/baummarder/freeway-src) | Paused — continuing this project alone became too much to take on. |
 
 <details>
 <summary>🪦 Archived / abandoned projects</summary>
 
-- [AERDLL.github.io](https://github.com/baummarder/AERDLL.github.io) — Quick web experiments and small ideas.
+- [AERDLL.github.io](https://github.com/baummarder/AERDLL.github.io) — Web experiments and small ideas.
 - [AutoTranslator](https://github.com/baummarder/AutoTranslator) — An auto-translator project.
-- [baummarder.github.io](https://github.com/baummarder/baummarder.github.io) — An earlier version of my personal website.
+- [baummarder.github.io](https://github.com/baummarder/baummarder.github.io) — An earlier personal website.
 - [BrownM](https://github.com/baummarder/BrownM) — A Java project exploring software ideas.
 - [FurrytailLauncher](https://github.com/baummarder/FurrytailLauncher) — A Minecraft launcher based on Prism Launcher.
 - [FurryTailLauncherWebsite](https://github.com/baummarder/FurryTailLauncherWebsite) — Website for FurrytailLauncher.
@@ -164,7 +145,7 @@ Technologies I've worked with or experimented with:
 
 I see AI as a useful tool for software development, research and creative work.
 
-It should **support people, not replace them**. Humans should remain involved, make the decisions and do meaningful work.
+It should **support people, not replace them**. Humans should remain involved, make decisions and receive credit for their work.
 
 ## 📊 GitHub activity
 
@@ -180,6 +161,6 @@ It should **support people, not replace them**. Humans should remain involved, m
 
 *Building weird, useful and ambitious things — one commit at a time. 🌲*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:2E2E2E,18:2E2E2E,18:E53935,34:E53935,34:F9A825,50:F9A825,50:FFFFFF,66:FFFFFF,66:1E88E5,82:1E88E5,82:43A047,100:43A047&section=footer" width="100%" alt="Disability Pride Flag colors wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:2E2E2E,18:2E2E2E,18:E53935,34:E53935,34:F9A825,50:F9A825,50:FFFFFF,66:FFFFFF,66:1E88E5,82:1E88E5,82:43A047,100:43A047&section=footer" width="100%" alt="Decorative footer" />
 
 </div>
