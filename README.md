@@ -64,7 +64,7 @@ The machines and tools I use for development, testing and experimentation. This 
 
 | Area | Tools |
 |---|---|
-| IDEs & editors | IntelliJ IDEA, Visual Studio Code |
+| IDEs & editors | IntelliJ IDEA, Visual Studio Code, Apache NetBeans, Adobe Dreamweaver |
 | Java runtimes / JDKs | SAP Machine Java 17 and 21 |
 | Version control | Git, GitHub |
 | Languages & scripting | Rust, Java, Python, C, C++, C#, JavaScript, Lua, Scala |
