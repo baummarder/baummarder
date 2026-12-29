@@ -49,8 +49,8 @@ I enjoy learning by building things, investigating complicated problems and brin
 | [PanaCore](https://github.com/baummarder/CFW-for-DMP-BDT310EG) | Custom firmware research for the Panasonic DMP-BDT310EG. | Research / development |
 | HellFireOS | Operating-system research for the first-generation Amazon Fire TV (bueller). | Work in progress |
 | [NØVA Flash Studio](https://github.com/baummarder/nova-flash-studio) | Native Rust animation and game-development studio inspired by the classic Flash workflow. | In development |
-| [xHoly](https://github.com/baummarder/xHoly) | Research into Xbox One and Xbox Series X|S emulation using High-Level Emulation. | Paused |
-| [GTAVLegacyRW](https://github.com/baummarder/GTAVLegacyRW) | Experiments and rework work around the GTA V Legacy project. | Experimental |
+| [xHoly](https://github.com/baummarder/xHoly) | Research into Xbox One and Xbox Series consoles using High-Level Emulation. | Paused |
+| [GTAVLegacyRW](https://github.com/baummarder/GTAVLegacyRW) | Experiments and rework around the GTA V Legacy project. | Experimental |
 
 I also maintain smaller tools, utilities and hardware experiments. Not every experiment becomes a finished release.
 
