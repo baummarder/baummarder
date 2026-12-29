@@ -10,6 +10,10 @@ I build software, experiment with hardware and explore emulation, reverse engine
 
 **Open source · Creative freedom · Privacy · Learning in public**
 
+![Profile views](https://komarev.com/ghpvc/?username=baummarder&style=flat-square&color=5BCEFA)
+![GitHub followers](https://img.shields.io/github/followers/baummarder?style=flat-square&color=5BCEFA)
+![GitHub stars](https://img.shields.io/github/stars/baummarder?affiliations=OWNER&style=flat-square&color=F9A825)
+
 [![Website](https://img.shields.io/badge/Website-open--fw.is--a.software-5BCEFA?style=for-the-badge&logo=sparkles&logoColor=white)](https://open-fw.is-a.software/)
 [![YouTube](https://img.shields.io/badge/YouTube-NovaTech__de-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@NovaTech_de)
 [![Modrinth](https://img.shields.io/badge/Modrinth-Concorde-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/user/Concorde)
@@ -50,6 +54,20 @@ I enjoy learning by building things, investigating complicated problems and brin
 
 I also maintain smaller tools, utilities and hardware experiments. Not every experiment becomes a finished release.
 
+## 🧪 What I'm currently exploring
+
+- **Desktop software:** building native tools and keeping classic desktop workflows alive.
+- **Firmware research:** understanding embedded devices, boot processes and low-level system components.
+- **Messaging compatibility:** investigating modern XMPP authentication and maintaining a classic Pidgin-based client.
+- **Retro hardware:** repurposing older computers and consoles for experiments, testing and preservation.
+
+<details>
+<summary>🧭 Project philosophy</summary>
+
+I like projects that combine practical engineering with curiosity. I document experiments, separate confirmed findings from assumptions and prefer open formats and maintainable tools.
+
+</details>
+
 ## 🖥️ Hardware & software
 
 The machines and tools I use for development, testing and experimentation. This is a practical overview, not an exhaustive inventory.
@@ -65,6 +83,7 @@ The machines and tools I use for development, testing and experimentation. This 
 | Area | Tools |
 |---|---|
 | IDEs & editors | IntelliJ IDEA, Visual Studio Code, Apache NetBeans, Adobe Dreamweaver |
+| Documentation & notes | Markdown, project READMEs and technical notes |
 | Java runtimes / JDKs | SAP Machine Java 17 and 21 |
 | Version control | Git, GitHub |
 | Languages & scripting | Rust, Java, Python, C, C++, C#, JavaScript, Lua, Scala |
@@ -74,6 +93,9 @@ The machines and tools I use for development, testing and experimentation. This 
 
 ### Computers & boards
 
+<details>
+<summary>🖥️ Main and test systems</summary>
+
 | Device | Hardware / role |
 |---|---|
 | Main desktop | Intel Core i7-12700F, NVIDIA GeForce RTX 5070, 64 GB DDR4, 4 TB NVMe SSD |
@@ -82,6 +104,8 @@ The machines and tools I use for development, testing and experimentation. This 
 | Raspberry Pi 4 Model B | Linux, serial console work and hardware experiments |
 | ESP32 development boards | ESP32 / ESP32-S3 projects and embedded development |
 | Retro devices & consoles | Older PCs, handhelds and consoles for preservation, tinkering and homebrew projects |
+
+</details>
 
 ## 🧰 Languages & technologies
 
@@ -150,6 +174,9 @@ It should **support people, not replace them**. Humans should remain involved, m
 ## 📊 GitHub activity
 
 <div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=baummarder&show_icons=true&hide_border=true&theme=transparent&title_color=5BCEFA&icon_color=F5A9B8&text_color=FFFFFF&rank_icon=github" alt="GitHub statistics" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baummarder&layout=compact&hide_border=true&theme=transparent&title_color=5BCEFA&text_color=FFFFFF" alt="Most used languages" height="165" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=baummarder&theme=transparent&hide_border=true&ring=5BCEFA&fire=F5A9B8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5BCEFA&sideLabels=F5A9B8&dates=FFFFFF" alt="GitHub contribution streak" width="75%" />
 
