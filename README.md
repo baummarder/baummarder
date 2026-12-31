@@ -17,6 +17,7 @@ I build software, experiment with hardware and explore emulation, reverse engine
 [![Website](https://img.shields.io/badge/Website-open--fw.is--a.software-5BCEFA?style=for-the-badge&logo=sparkles&logoColor=white)](https://open-fw.is-a.software/)
 [![YouTube](https://img.shields.io/badge/YouTube-NovaTech__de-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@NovaTech_de)
 [![Modrinth](https://img.shields.io/badge/Modrinth-Concorde-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/user/Concorde)
+[![Mastodon](https://img.shields.io/badge/Mastodon-@baummarder-6364FF?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.social/@baummarder)
 [![Bluesky](https://img.shields.io/badge/Bluesky-thatdslguy-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/thatdslguy.bsky.social)
 [![Reddit](https://img.shields.io/badge/Reddit-illumoser-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/illumoser/)
 [![Matrix](https://img.shields.io/badge/Matrix-illuminatus__est-0DBD8B?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@illuminatus_est:matrix.org)
