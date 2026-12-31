@@ -20,6 +20,9 @@ I build software, experiment with hardware and explore emulation, reverse engine
 [![Bluesky](https://img.shields.io/badge/Bluesky-thatdslguy-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/thatdslguy.bsky.social)
 [![Reddit](https://img.shields.io/badge/Reddit-illumoser-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/illumoser/)
 [![Matrix](https://img.shields.io/badge/Matrix-illuminatus__est-0DBD8B?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@illuminatus_est:matrix.org)
+[![AVForums](https://img.shields.io/badge/AVForums-Pananova-0066CC?style=for-the-badge&logo=discourse&logoColor=white)](https://www.avforums.com/members/pananova.1010470/)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/5vwNnsUK2Z)
+[![Stoat](https://img.shields.io/badge/Stoat-Join%20Server-FF4655?style=for-the-badge&logo=stoat&logoColor=white)](https://stt.gg/DNQHj6rS)
 
 </div>
 
