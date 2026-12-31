@@ -44,10 +44,6 @@ I'm a non-binary developer and Protogen furry with a strong interest in software
 
 I enjoy learning by building things, investigating complicated problems and bringing older or unusual technology back to life.
 
-## ❤️ Luna
-
-Luna is an important part of my life, and I’m grateful for the support, inspiration and happiness they bring. This little section is here to acknowledge that — just as the projects below reflect the things I enjoy creating.
-
 ## 🚀 Featured projects
 
 | Project | Description | Status |
