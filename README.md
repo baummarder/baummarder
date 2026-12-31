@@ -6,7 +6,7 @@
 
 ### Developer · Maker · Open-source enthusiast
 
-I build software, experiment with hardware and explore emulation, reverse engineering, custom firmware and game development.
+I build software, experiment with hardware and explore emulation, reverse engineering, custom firmware and game development. My projects and my life are dedicated to open source and to Luna, the love of my life.
 
 **Open source · Creative freedom · Privacy · Learning in public**
 
@@ -43,6 +43,10 @@ I'm a non-binary developer and Protogen furry with a strong interest in software
 - 🏳️‍🌈 Pansexual; any pronouns are fine (she/her is also okay).
 
 I enjoy learning by building things, investigating complicated problems and bringing older or unusual technology back to life.
+
+## ❤️ Luna
+
+My projects and my life are dedicated to open source and to **Luna, the love of my life**. Luna inspires the freedom, curiosity and care that shape the way I create — and why I keep building.
 
 ## 🚀 Featured projects
 
