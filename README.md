@@ -6,7 +6,7 @@
 
 ### Developer · Maker · Open-source enthusiast
 
-I build software, experiment with hardware and explore emulation, reverse engineering, custom firmware and game development. My projects and my life are dedicated to open source and to Luna, the love of my life.
+I build software, experiment with hardware and explore emulation, reverse engineering, custom firmware and game development. I believe in open source, creative freedom and learning by doing.
 
 **Open source · Creative freedom · Privacy · Learning in public**
 
@@ -46,7 +46,7 @@ I enjoy learning by building things, investigating complicated problems and brin
 
 ## ❤️ Luna
 
-My projects and my life are dedicated to open source and to **Luna, the love of my life**. Luna inspires the freedom, curiosity and care that shape the way I create — and why I keep building.
+Luna is an important part of my life, and I’m grateful for the support, inspiration and happiness they bring. This little section is here to acknowledge that — just as the projects below reflect the things I enjoy creating.
 
 ## 🚀 Featured projects
 
