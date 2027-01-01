@@ -31,7 +31,7 @@ I build software, experiment with hardware and explore emulation, reverse engine
 
 ### Contents
 
-[About me](#about-me) · [Featured projects](#-featured-projects) · [What I'm currently exploring](#-what-im-currently-exploring) · [Hardware & software](#️-hardware--software) · [Languages & technologies](#-languages--technologies) · [Areas of interest](#-areas-of-interest) · [On hold / archived](#-on-hold) · [My thoughts on AI](#-my-thoughts-on-ai) · [GitHub activity](#-github-activity)
+[About me](#about-me) · [Areas of interest](#-areas-of-interest) · [Featured projects](#-featured-projects) · [What I'm currently exploring](#-what-im-currently-exploring) · [Hardware & software](#️-hardware--software) · [Languages & technologies](#-languages--technologies) · [On hold / archived](#-on-hold) · [My thoughts on AI](#-my-thoughts-on-ai) · [GitHub activity](#-github-activity)
 
 ---
 
@@ -49,6 +49,15 @@ I'm a non-binary developer and Protogen furry with a strong interest in software
 - 🏳️‍🌈 Pansexual; any pronouns are fine (she/her is also okay).
 
 I enjoy learning by building things, investigating complicated problems and bringing older or unusual technology back to life.
+
+## 🔭 Areas of interest
+
+- 🎮 Emulator development, game compatibility and homebrew.
+- 🦀 Native desktop applications and systems programming.
+- 🧩 Reverse engineering and software internals.
+- 🔧 Hardware experiments, embedded systems and custom firmware.
+- 🌐 Websites, self-hosting and infrastructure.
+- 💾 Retro computing and digital preservation.
 
 ## 🚀 Featured projects
 
@@ -143,15 +152,6 @@ The machines and tools I use for development, testing and experimentation. This 
 ![Processing](https://img.shields.io/badge/Processing-006699?style=flat-square&logo=processingfoundation&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
 
-## 🔭 Areas of interest
-
-- 🎮 Emulator development, game compatibility and homebrew.
-- 🦀 Native desktop applications and systems programming.
-- 🧩 Reverse engineering and software internals.
-- 🔧 Hardware experiments, embedded systems and custom firmware.
-- 🌐 Websites, self-hosting and infrastructure.
-- 💾 Retro computing and digital preservation.
-
 ## 🐢 Progress & availability
 
 Some projects move slowly because research, testing and debugging take time. I prefer documenting what works, what doesn't and what still needs investigation instead of presenting unfinished experiments as completed software.
@@ -177,9 +177,7 @@ Some projects move slowly because research, testing and debugging take time. I p
 
 ## 🤖 My thoughts on AI
 
-I see AI as a useful tool for software development, research and creative work.
-
-It should **support people, not replace them**. Humans should remain involved, make decisions and receive credit for their work.
+I see AI as a useful tool for software development, research and creative work — it should **support people, not replace them**. Humans stay involved, make the decisions and get credit for their work.
 
 ## 📊 GitHub activity
 
